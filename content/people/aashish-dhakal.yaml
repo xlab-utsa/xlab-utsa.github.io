@@ -1,0 +1,19 @@
+id: aashish-dhakal
+name: Aashish Dhakal
+status: published
+labRoles:
+  - role: phd-student
+    current: true
+    start: "2025"
+affiliations:
+  - institutionId: utsa
+    department: Computer Science
+    roleTitle: AI in Education Research
+bio: Aashish works on AI in Education. His primary work focuses on student modeling for Intelligent Tutoring Systems, using LLMs and educational frameworks to make knowledge tracing models more interpretable and instructionally meaningful. He also collaborates on research automating systematic literature reviews of scientific documents.
+photo: /images/people/aashish-dhakal.jpg
+roleTitle: AI in Education Research
+links:
+  linkedin: https://www.linkedin.com/in/aashish-dhakal-cs/
+  email: aashish.dhakal@utsa.edu
+updatedAt: 2026-12-11
+updatedBy: aashish-dhakal
