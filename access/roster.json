@@ -49,6 +49,14 @@
       "role": "member",
       "personId": "cristian-rivera",
       "active": true
+    },
+    {
+      "id": "anika-pulido",
+      "name": "Anika Pulido",
+      "email": "anika.pulido@utsa.edu",
+      "role": "member",
+      "personId": "anika-pulido",
+      "active": true
     }
   ]
 }
